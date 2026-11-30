@@ -1,5 +1,14 @@
 # Plataforma SaaS - Cliente Flutter
 
+## Estado vigente — PROSPECTOR Academic v1.0.0
+
+Flutter Web publicado en Vercel con Batch habilitado en build y Backend como autoridad de negocio. Incluye onboarding, gestión comercial, historial y detalle de lotes, generación de 1–5 consultas, revisión, exportación antes de confirmar, incorporación y reconciliación. Las capacidades Batch se restringen a ADMIN/OWNER y propiedad del lote; MEMBER conserva las operaciones comerciales autorizadas. El dashboard muestra lotes. Véase [manifiesto congelado](ACADEMIC-RELEASE-v1.0.0.md).
+
+**Nota histórica:** el README anterior se conserva a continuación como referencia del Core previo a Batch. Las afirmaciones de generación deshabilitada, Jobs legacy y ausencia de flag no describen la entrega final. El Dockerfile.vercel fija PROSPECTOR_BATCH_ENABLED=true por defecto.
+
+---
+
+
 Cliente Flutter multiplataforma de la Plataforma SaaS universitaria para gestion de campanas y prospeccion automatizada.
 
 ## Despliegue productivo en Vercel
